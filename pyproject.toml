@@ -55,7 +55,7 @@ Changelog = "https://github.com/aethexai/aethexai-python/blob/main/CHANGELOG.md"
 # av<15 — so av>=15 is unreachable until aioice/aiortc are bumped.
 realtime = [
     "aiortc>=1.9.0",
-    "aioice>=0.9.0,<0.10",
+    "aioice>=0.9.0,<0.11",
     "av>=14.0.0,!=14.4.0,<15",
 ]
 # The audio extra installs PyAV (av) for client-side format conversion /
